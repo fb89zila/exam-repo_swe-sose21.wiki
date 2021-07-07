@@ -1,7 +1,7 @@
 # Developer section
 ### Contents
 - [Introduction](#introduction)
-- [Class diagram](#class_diagram)
+- [Class diagram](#class-diagram)
 - [References](#references)
 
 ## Introduction
