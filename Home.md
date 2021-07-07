@@ -5,4 +5,5 @@ Welcome to the project wiki for our software development exam!
   - [[Introduction|User#introduction]]
 - [[Developer|Developer]]
   - [[Introduction|Developer#introduction]]
+  - [[Class diagram|Developer#class-diagram]]
   - [[References|Developer#references]]
