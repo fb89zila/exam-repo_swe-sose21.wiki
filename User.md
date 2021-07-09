@@ -1,6 +1,6 @@
 # User section
 ### Contents
-- [Introduction](#introduction)
+- [Introduction](#introduction-)
 
 ## Introduction [&#x21A5;](#developer-section)
 This is the user section of the wiki.  
