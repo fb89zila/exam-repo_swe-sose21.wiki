@@ -1,10 +1,10 @@
 # Developer section
 ### Contents
-- [Introduction](#introduction)
-- [Activity diagram](#activity-diagram)
-- [Class diagram](#class-diagram)
-- [Class reference](#class-reference)
-- [References](#references)
+- [Introduction](#introduction-)
+- [Activity diagram](#activity-diagram-)
+- [Class diagram](#class-diagram-)
+- [Class reference](#class-reference-)
+- [References](#references-)
 
 ## Introduction [&#x21A5;](#developer-section)
 This is the developer section of the wiki.  
