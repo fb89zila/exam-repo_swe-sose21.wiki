@@ -4,7 +4,7 @@
 - [Activity diagram](#activity-diagram-)
 - [Class diagram](#class-diagram-)
 - [Class reference](#class-reference-)
-- [Used regular expression](#used-regular-expression-)
+- [Used regular expression](#used-regular-expressions-)
 - [References](#references-)
 
 ## Introduction [&#x21A5;](#developer-section)
@@ -21,7 +21,7 @@ It will contain a references to used assets as well as information about the pro
 The documentation about the classes and their members can be found [here](https://fb89zila.github.io/exam-repo_swe-sose21/).  
 The site was generated with [doxygen](https://www.doxygen.nl/index.html).
 
-## Used regular expression [&#x21A5;](#developer-section)
+## Used regular expressions [&#x21A5;](#developer-section)
 ### MarkdownParser
 |Markdown|RegEx|Description|
 |---|---|---|
