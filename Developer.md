@@ -4,6 +4,7 @@
 - [Activity diagram](#activity-diagram-)
 - [Class diagram](#class-diagram-)
 - [Class reference](#class-reference-)
+- [Used regular expression](#used-regular-expression-)
 - [References](#references-)
 
 ## Introduction [&#x21A5;](#developer-section)
@@ -19,6 +20,22 @@ It will contain a references to used assets as well as information about the pro
 ## Class reference [&#x21A5;](#developer-section)
 The documentation about the classes and their members can be found [here](https://fb89zila.github.io/exam-repo_swe-sose21/).  
 The site was generated with [doxygen](https://www.doxygen.nl/index.html).
+
+## Used regular expression [&#x21A5;](#developer-section)
+### MarkdownParser
+|Markdown|RegEx|Description|
+|---|---|---|
+|Math element|[regexr.com](regexr.com/61ofg)|Group[1]: math element|
+|Headline|[regexr.com](regexr.com/61ofp)|Group[1]: length equals type of headline<br/>Group[2]: text in headline|
+|Lists|[regexr.com](regexr.com/61ogt)|Group[1]: length/2 equals depth of list<br/>Group[2]: item text|
+|Quotes|[regexr.com](regexr.com/61oj2)|Group[1]: length equals depth of quote<br/>Group[2]: item text|
+|Bold|[regexr.com](regexr.com/61nv6)|Group[2]: bold text<br/>Used first in case of nested cursive text|
+|Cursive/Italic|[regexr.com](regexr.com/61nv3)|Group[2]: cursive text|
+
+### MathParser
+|Markdown|RegEx|Description|
+|---|---|---|
+|Function f(x)|[regexr.com](regexr.com/61p25)|Group[1]: input or variable<br/>Group[2]: equation term<br/>Group[3]: variable in equation term|
 
 ## References [&#x21A5;](#developer-section)
 ### Math.Net
