@@ -22,20 +22,22 @@ The documentation about the classes and their members can be found [here](https:
 The site was generated with [doxygen](https://www.doxygen.nl/index.html).
 
 ## Used regular expressions [&#x21A5;](#developer-section)
-### MarkdownParser
-|Markdown|RegEx|Description|
-|---|---|---|
-|Math element|[regexr.com](https://www.regexr.com/61ofg)|Group[1]: math element|
-|Headline|[regexr.com](https://www.regexr.com/61ofp)|Group[1]: length equals type of headline<br/>Group[2]: text in headline|
-|Lists|[regexr.com](https://www.regexr.com/61ogt)|Group[1]: length/2 equals depth of list<br/>Group[2]: item text|
-|Quotes|[regexr.com](https://www.regexr.com/61oj2)|Group[1]: length equals depth of quote<br/>Group[2]: item text|
-|Bold|[regexr.com](https://www.regexr.com/61nv6)|Group[2]: bold text<br/>Used first in case of nested cursive text|
-|Cursive/Italic|[regexr.com](https://www.regexr.com/61nv3)|Group[2]: cursive text|
+### MarkdownParser (Dictionary<string, Regex> TextRx)
+|Markdown|Dictionary key|RegEx|Description|
+|---|---|---|---|
+|Math element|math|[regexr.com](https://www.regexr.com/61ofg)|Group[1]: math element|
+|Headline|headline|[regexr.com](https://www.regexr.com/61ofp)|Group[1]: length equals type of headline<br/>Group[2]: text in headline|
+|Lists|list|[regexr.com](https://www.regexr.com/61ogt)|Group[1]: length/2 equals depth of list<br/>Group[2]: item text|
+|Quotes|quote|[regexr.com](https://www.regexr.com/61oj2)|Group[1]: length equals depth of quote<br/>Group[2]: item text|
+|Bold|bold|[regexr.com](https://www.regexr.com/61nv6)|Group[2]: bold text<br/>Used first in case of nested cursive text|
+|Cursive/Italic|cursive|[regexr.com](https://www.regexr.com/61nv3)|Group[2]: cursive text|
 
-### MathParser
-|Markdown|RegEx|Description|
-|---|---|---|
-|Function f(x)|[regexr.com](https://www.regexr.com/61p25)|Group[1]: input or variable<br/>Group[2]: equation term<br/>Group[3]: variable in equation term|
+### MathParser (Dictionary<string, Regex> MathRx)
+|Markdown|Dictionary key|RegEx|Description|
+|---|---|---|---|
+|Function f(x)|svfunction|[regexr.com](https://www.regexr.com/61p25)|Group[1]: input or variable<br/>Group[2]: equation term<br/>Group[3]: variable in equation term|
+
+> "RegExr is an online tool to learn, build, & test Regular Expressions (RegEx / RegExp)." - regexr.com
 
 ## References [&#x21A5;](#developer-section)
 ### Math.Net
