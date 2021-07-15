@@ -27,7 +27,7 @@ The site was generated with [doxygen](https://www.doxygen.nl/index.html).
 |---|---|---|
 |Math element|[regexr.com](https://www.regexr.com/61ofg)|Group[1]: math element|
 |Headline|[regexr.com](https://www.regexr.com/61ofp)|Group[1]: length equals type of headline<br/>Group[2]: text in headline|
-|Lists|[regexr.com](https://www.regexr.com/61ogt)|Group[1]: length/2 equals depth of list<br/>Group[2]: item text|
+|Lists|[regexr.com](https://www.regexr.com/61ogt)|Group[1]: (length/2)+1 equals depth of list<br/>Group[2]: item text|
 |Quotes|[regexr.com](https://www.regexr.com/61oj2)|Group[1]: length equals depth of quote<br/>Group[2]: item text|
 |Bold|[regexr.com](https://www.regexr.com/61nv6)|Group[2]: bold text<br/>Used first in case of nested cursive text|
 |Cursive/Italic|[regexr.com](https://www.regexr.com/61nv3)|Group[2]: cursive text|
