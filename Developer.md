@@ -36,6 +36,7 @@ The site was generated with [doxygen](https://www.doxygen.nl/index.html).
 |Markdown|Dictionary key|RegEx|Description|
 |---|---|---|---|
 |Function f(x)|svfunction|[regexr.com](https://www.regexr.com/61p25)|Group[1]: input or variable<br/>Group[2]: equation term<br/>Group[3]: variable in equation term|
+|Output parameter|params|[regexr.com](https://www.regexr.com/621hl)|`MatchCollection` with Group[1] being the parameter|
 
 > "RegExr is an online tool to learn, build, & test Regular Expressions (RegEx / RegExp)." - regexr.com
 
