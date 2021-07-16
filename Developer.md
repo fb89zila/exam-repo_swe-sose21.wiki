@@ -25,18 +25,18 @@ The site was generated with [doxygen](https://www.doxygen.nl/index.html).
 ### MarkdownParser (Dictionary<string, Regex> TextRx)
 |Markdown|Dictionary key|RegEx|Description|
 |---|---|---|---|
-|Math element|math|[regexr.com](https://www.regexr.com/61ofg)|Group[1]: type of element<br/>Group[2]: element<br/>Group[3]: parameter for output|
-|Headline|headline|[regexr.com](https://www.regexr.com/61ofp)|Group[1]: length equals type of headline<br/>Group[2]: text in headline|
-|Lists|list|[regexr.com](https://www.regexr.com/61ogt)|Group[1]: length/2 equals depth of list<br/>Group[2]: item text|
-|Quotes|quote|[regexr.com](https://www.regexr.com/61oj2)|Group[1]: length equals depth of quote<br/>Group[2]: item text|
-|Bold|bold|[regexr.com](https://www.regexr.com/61nv6)|Group[2]: bold text<br/>Used first in case of nested cursive text|
-|Cursive/Italic|cursive|[regexr.com](https://www.regexr.com/61nv3)|Group[2]: cursive text|
+|Math element|math|[regexr.com](https://www.regexr.com/61ofg)|Groups[1]: type of element<br/>Groups[2]: element<br/>Groups[3]: parameter for output|
+|Headline|headline|[regexr.com](https://www.regexr.com/61ofp)|Groups[1]: length equals type of headline<br/>Groups[2]: text in headline|
+|Lists|list|[regexr.com](https://www.regexr.com/61ogt)|Groups[1]: length/2 equals depth of list<br/>Groups[2]: item text|
+|Quotes|quote|[regexr.com](https://www.regexr.com/61oj2)|Groups[1]: length equals depth of quote<br/>Groups[2]: item text|
+|Bold|bold|[regexr.com](https://www.regexr.com/61nv6)|Groups[2]: bold text<br/>Used first in case of nested cursive text|
+|Cursive/Italic|cursive|[regexr.com](https://www.regexr.com/61nv3)|Groups[2]: cursive text|
 
 ### MathParser (Dictionary<string, Regex> MathRx)
 |Markdown|Dictionary key|RegEx|Description|
 |---|---|---|---|
-|Function f(x)|svfunction|[regexr.com](https://www.regexr.com/61p25)|Group[1]: input or variable<br/>Group[2]: equation term<br/>Group[3]: variable in equation term|
-|Output parameter|params|[regexr.com](https://www.regexr.com/621hl)|`MatchCollection` with Group[1] being the parameter|
+|Function f(x)|svfunction|[regexr.com](https://www.regexr.com/61p25)|Groups[1]: input or variable<br/>Groups[2]: equation term<br/>Groups[3]: variable in equation term|
+|Output parameter|params|[regexr.com](https://www.regexr.com/621hl)|`MatchCollection` with Groups[1] being the parameter|
 
 > "RegExr is an online tool to learn, build, & test Regular Expressions (RegEx / RegExp)." - regexr.com
 
