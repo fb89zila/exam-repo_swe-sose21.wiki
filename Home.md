@@ -3,6 +3,8 @@ Welcome to the project wiki for our software development exam!
 # Content
 - [[User|User]]
   - [[Introduction|User#introduction-]]
+  - [[Markdown Math Element|User#markdown-math-element-]]
+
 - [[Developer|Developer]]
   - [[Introduction|Developer#introduction-]]
   - [[Activity diagram|Developer#activity-diagram-]]
