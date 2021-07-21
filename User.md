@@ -56,7 +56,7 @@ Here you find the syntax of the custom Markdown math element and every parameter
 
 |Type of Output|Parameter|
 |---|---|
-|Result of function</br>with given input</br>(optional precision,</br>default = 2)|`result(<input>)[<precision>]`|
+|Result of function with given input<br/>(optional precision, default = 2)|`result(<input>)[<precision>]`|
 
 </td>
 </tr>
