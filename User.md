@@ -16,8 +16,7 @@ With version 1.0 the program provides support for Markdown documents with the fo
 - Lists up to level 3
 - Blockquotes up to level 3
 - Bold and cursive/italic text (seperated & mixed)
-- Simple text with or without linebreaks
-- Paragraphs
+- Simple text with or without linebreaks and paragraphs
 - Inline LaTeX math (e.g. `$element$`)
 - Other LaTeX commands (not tested, use at own risk)
 - [Custom syntax](#markdown-math-element-) for mathematical objects
