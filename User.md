@@ -51,7 +51,7 @@ Here you find the syntax of the custom Markdown math element and every parameter
 </tr>
 <tr>
 <td><code>svfunc</code></td>
-<td>Single Variable Function</td>
+<td>Single Variable<br/>Function</td>
 <td>
 
 |Type of Output|Parameter|
