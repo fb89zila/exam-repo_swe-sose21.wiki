@@ -41,7 +41,7 @@ Data was collected with .NET's [Coverlet](https://github.com/coverlet-coverage/c
 |Markdown|Dictionary key|RegEx|Description|
 |---|---|---|---|
 |Function f(x)|svfunction|[regexr.com](https://www.regexr.com/61p25)|Groups[1]: input or variable<br/>Groups[2]: equation term<br/>Groups[3]: variable in equation term|
-|Output parameter|params|[regexr.com](https://www.regexr.com/621hl)|`MatchCollection` with Groups[1] being the parameter|
+|Output parameter|params|[regexr.com](https://www.regexr.com/621hl)|`MatchCollection`<br/>Groups[1] being the parameter<br/>Groups[2] ***optional***: input(s) (separated by comma)<br/>Groups[3] ***optional***: precision of output|
 
 > "RegExr is an online tool to learn, build, & test Regular Expressions (RegEx / RegExp)." - regexr.com
 
