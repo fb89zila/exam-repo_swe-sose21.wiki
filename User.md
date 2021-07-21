@@ -1,33 +1,65 @@
 # User section
 ### Contents
 - [Introduction](#introduction-)
+- [Preface](#preface-)
+- [Command-line interface (CLI)](#command-line-interface-)
 - [Markdown Math Element](#markdown-math-element-)
 
-## Introduction [&#x21A5;](#developer-section)
+## Introduction [&#x21A5;](#user-section)
 This is the user section of the wiki.  
-It will contain a small documentation about the functions of the program.
+It contains information about the usage of the program and about things to look out for.
 
-## Markdown Math Element [&#x21A5;](#developer-section)
+## Preface [&#x21A5;](#user-section)
+With version 1.0 the program provides support for Markdown documents with the following syntax elements:
+
+- Headlines/Headings up to level 3
+- Lists up to level 3
+- Blockquotes up to level 3
+- Bold and cursive/italic text (seperated & mixed)
+- Simple text with or without linebreaks
+- Paragraphs
+- Inline LaTeX math (e.g. `$element$`)
+- Other LaTeX commands (not tested, use at own risk)
+- [Custom syntax](#markdown-math-element-) for mathematical objects
+
+## Command-line interface [&#x21A5;](#user-section)
+To use the program, run the executable as follows:
+``` sh
+mdtotex <path to markdown file> [<path to output>]
+```
+
+The input has to be a Markdown file (`.md`) while the output path is optional.  
+Output is generated as followed:
+|Output path|Output location|
+|---|---|
+|not specified|`inputfolder/latex/<mdname>.tex`|
+|`path-to-folder/`|`path-to-folder/<mdname>.tex`|
+|`path-to-folder/<file-name>.tex`|`path-to-folder/<file-name>.tex`|
+
+
+## Markdown Math Element [&#x21A5;](#user-section)
 Here you find the syntax of the custom Markdown math element and every parameter that can currently be used.
 
 #### Syntax: `!{type} element !{p1}{p2}...`
-
-<table><tr><th>
-<code>!{type}</code>
-</th>
-<th>
-<code>!{p1}{p2}...</code>
-</th></tr>
-<tr><td>
-
-|Type of mathematical element|Parameter|
-|---|---|
-|Single Variable Function|`svfunc`|
-
-</td><td>
+&nbsp;
+<table>
+<caption><code>!{type}</code></caption>
+<tr>
+<th>type</th>
+<th>Description</th>
+<th>Options for parameters <code>!{p1}{p2}...</code></th>
+</tr>
+<tr>
+<td><code>svfunc</code></td>
+<td>Single Variable Function</td>
+<td>
 
 |Type of Output|Parameter|
 |---|---|
-|Calculate Element (input needed)|`result`|
+|Result of function</br>with given input</br>(optional precision,</br>default = 2)|`result(<input>)[<precision>]`|
 
-</td></tr></table>
+</td>
+</tr>
+</table>
+
+> Each output is added as a new line under the converted element.
