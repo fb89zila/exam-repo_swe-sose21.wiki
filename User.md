@@ -61,4 +61,5 @@ Here you find the syntax of the custom Markdown math element and every parameter
 </tr>
 </table>
 
-> Each output is added as a new line under the converted element.
+> Each output is added as a new line under the converted element.  
+> Complex numbers cannot be calculated, when tried the output will be `NaN`.
