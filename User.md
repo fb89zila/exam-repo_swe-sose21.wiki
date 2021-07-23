@@ -10,15 +10,17 @@ This is the user section of the wiki.
 It contains information about the usage of the program and about things to look out for.
 
 ## Preface [&#x21A5;](#user-section)
-With version 1.0 the program provides support for Markdown documents with the following syntax elements:
+With version 1.2 the program provides support for Markdown documents with the following syntax elements:
 
 - Headlines/Headings up to level 3
 - Lists up to level 3
 - Blockquotes up to level 3
 - Bold and cursive/italic text (seperated & mixed)
-- Simple text with or without linebreaks and paragraphs
+- Inline verbatim with single ticks
+- Simple text with or without linebreaks
+- Paragraphs
 - Inline LaTeX math (e.g. `$element$`)
-- Other LaTeX commands (not tested, use at own risk)
+- Other LaTeX commands (not much tested, use at own risk)
 - [Custom syntax](#markdown-math-element-) for mathematical objects
 
 ## Command-line interface [&#x21A5;](#user-section)
@@ -46,7 +48,7 @@ Here you find the syntax of the custom Markdown math element and every parameter
 <tr>
 <th>type</th>
 <th>Description</th>
-<th>Options for parameters <code>!{p1}{p2}...</code></th>
+<th>Options for parameters<sup>[1]</sup> <code>!{p1}{p2}...</code></th>
 </tr>
 <tr>
 <td><code>svfunc</code></td>
@@ -55,11 +57,16 @@ Here you find the syntax of the custom Markdown math element and every parameter
 
 |Type of Output|Parameter|
 |---|---|
-|Result of function with given input<br/>(optional precision, default = 2)|`result(<input>)[<precision>]`|
+|Calculated function with given input<br/>(optional precision, default = 2)|`result(<input>)[<precision>]`|
+|First root found in given bounds<sup>[2]</sup><br/>(optional precision, default = 2)|`root(<lower>,<upper>)[<precision>]`|
+|First derivative|`d1f`|
+|Calculated first derivative<br/>with given input<br/>(optional precision, default = 2)|`d1f(<input>)[<precision>]`|
+|Second derivative|`d2f`|
+|Calculated second<br/>derivative with given input<br/>(optional precision, default = 2)|`d2f(<input>)[<precision>]`|
 
 </td>
 </tr>
 </table>
 
-> Each output is added as a new line under the converted element.  
-> Complex numbers cannot be calculated, when tried the output will be `NaN`.
+> [1] Each output is added as a new line under the converted element.
+> [2] Uses [variant](https://numerics.mathdotnet.com/api/MathNet.Numerics.RootFinding/RobustNewtonRaphson.htm) of the Newton-Raphson algorithm which can fall back to bisection.
