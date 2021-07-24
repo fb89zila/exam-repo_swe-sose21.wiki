@@ -68,5 +68,5 @@ Here you find the syntax of the custom Markdown math element and every parameter
 </tr>
 </table>
 
-> [1] Each output is added as a new line under the converted element.
+> [1] Each output is added as a new line under the converted element.  
 > [2] Uses [variant](https://numerics.mathdotnet.com/api/MathNet.Numerics.RootFinding/RobustNewtonRaphson.htm) of the Newton-Raphson algorithm which can fall back to bisection.
